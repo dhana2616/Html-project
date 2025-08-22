@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+         label{
+            display: inline-block;
+            width: 200px;
+        }
+        .lkg{
+            background: linear-gradient(to bottom,  #87CEEB, #C7B8EA, #FFC0CB);
+            border: dotted;
+            padding: 10px;
+        }
+        table{
+            display: flex;
+            width: 100%;
+            background-color: rgb(82, 82, 82);
+            margin: 0px;
+            padding: 0px;
+            font-size: 30px;
+        }
+        a{
+            text-decoration: none;
+            color: white;
+            padding-right: 50px;
+            margin: 100px;
+        }
+        button{
+            background-color: rgb(145, 114, 118);
+            display: inline-block;
+            height: 70px;
+            width: 325px;
+            margin: 0px;
+            margin-top: 5px;
+            font-size: 20px;
+        }
+        body{
+            margin: 0px;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <table>
+            <thead>
+                <tr>
+                    <th><img src="../Assets/logo.png" alt=""></th>
+                    <th><a href="../Tables/home.html">Home</a></th>
+                    <th><a href="../Tables/table.html">Tables</a></th>
+                    <th><a href="../Forms/form1.html">Forms</a></th>
+                    <th><a href="../Multi media/audvid.html">Multimedia</a></th>
+                </tr>
+            </thead>
+        </table>
+    </nav>
+    <div class="lkg">
+    <nav>
+        <button><a href="../Forms/form1.html">Form1</a></button>
+        <button><a href="../Forms/form2.html">Form2</a></button>
+        <button><a href="../Forms/form3.html">Form3</a></button>
+        <button><a href="../Forms/form4.html">Form4</a></button>
+        <button><a href="../Forms/form5.html">Form5</a></button>
+    </nav>
+    <br><br>
+    <table border="1px">
+        <form>
+        <label for="First Name">First Name</label>
+        <input type="text" required><label for=""> (Max 50 Characters Allowed)</label>
+        <br><br>
+        <label for="Last Name">Last Name</label>
+        <input type="text" required><label for=""> (Max 50 Characters Allowed)</label>
+        <br><br>
+        <label for="Email ID">Email ID</label>
+        <input type="email" required>
+        <br><br>
+        <label for="Mobile Number">Mobile Number</label>
+        <input type="tel" minlength="1" maxlength="10">
+        <label for="">(10 Digits Allowed)</label>
+        <br><br>
+        <label for="Gender">Gender</label>
+        <input type="radio">
+        <label for="Male">Male</label>
+        <input type="radio">
+        <label for="Female">Female</label>
+        <br><br>
+        <label for="Date of Birth">Date of Birth(DOB)</label>
+        <select id="day" name="day">
+            <option value="Day">Day</option>
+        </select>
+        <select id="Month" name="Month">
+            <option value="">Month</option>
+        </select>
+        <select id="Year" name="Year">
+            <option value="">Year</option>
+        </select>
+        <br><br>
+        <label for="City">City</label>
+        <input type="text"><label for=""> (Max 50 Characters Allowed)</label>
+        <br><br>
+        <label for="Pin Code">Pin Code</label>
+        <input type="number"><label for=""> (Max 6 Numbers Allowed)</label>
+        <br><br>
+        <label for="State">State</label>
+        <input type="text"><label for=""> (Max 50 Characters Allowed)</label>
+        <br><br>
+        <label for="Country">Country</label>
+        <input type="text">
+        <br><br>
+        <div>
+        <label for="Hobbies">Hobbies</label>
+        <input type="checkbox">
+        <label for="Drawing">Drawing</label>
+        <input type="checkbox">
+        <label for="Singing">Singing</label>
+        <input type="checkbox">
+        <label for="Dancing">Dancing</label>
+        <input type="checkbox">
+        <label for="Sketching">Sketching</label>
+        </div>
+        <br><br>
+        <label for=""></label>
+        <input type="checkbox">
+        <label for="Others">Others</label>
+        <input type="text" placeholder="Ex-Teaching"><label for=""> (Max 50 Characters Allowed)</label>
+        <br><br>
+        <label for="">Qualification</label>
+        <input type="checkbox">
+        <label for="">High School(10th)</label>
+        <br>
+        <label for=""></label>
+        <input type="checkbox">
+        <label for="">Higher School(12th)</label>
+        <br>
+        <label for=""></label>
+        <input type="checkbox">
+        <label for="">Graduation(Bachelors)</label>
+        <br>
+        <label for=""></label>
+        <input type="checkbox">
+        <label for="">Post Graduation(Masters)</label>
+        <br>
+        <label for=""></label>
+        <input type="checkbox">
+        <label for="">Phd</label>
+        <br><br>
+        <label for="">Courses Applied For</label>
+        <input type="checkbox">
+        <label for="">BCA(Bachelor of Computer Applicatons)</label>
+        <br>
+        <label for=""></label>
+        <input type="checkbox">
+        <label for="">B.com(Bachelor of Commerce)</label>
+        <br>
+        <label for=""></label>
+        <input type="checkbox">
+        <label for="">B.Sc(Bachelor of Science)</label>
+        <br>
+        <label for=""></label>
+        <input type="checkbox">
+        <label for="">BA(Bachelor of Arts)</label>
+        <br>
+        <label for=""></label>
+        <input type="checkbox">
+        <label for="">MCA(Master of Computer Applications)</label>
+        <br>
+        <label for=""></label>
+        <input type="checkbox">
+        <label for="">M.Com(Master of Commerce)</label>
+        <br>
+        <label for=""></label>
+        <input type="checkbox">
+        <label for="">M.Sc(Master of Science)</label>
+        <br>
+        <label for=""></label>
+        <input type="checkbox">
+        <label for="">MA(Master of Arts)</label>
+        <br>
+        <br>
+        <label for=""></label>
+        <input type="submit" value="submit">
+        <input type="reset" value="Reset">
+        </form>
+    </table>
+    </div>
+</body>
+</html>
